@@ -1,5 +1,5 @@
 This page explains how you (as a researcher) can contribute to ProvideQ. <br>
-You can contribute the following things:
+You can contribute the following aspects:
 
 - **General Ideas:** ... of things that we can implement in the frontend/backend or API.
 - **Problem Masks:** requests for algorithmic problems that should be integrated into the website and API.
@@ -9,6 +9,8 @@ You can contribute the following things:
 You can contribute your ideas by (preferably) creating an issue with the "idea" tag in this wiki repo. <br>
 Otherwise, you can write an e-mail to provideq@lists.kit.edu. <br>
 We are happy about every contribution and appreciate your support! :)
+
+More details on how to contribute to the previously listed aspects are listed below:
 
 ## General Ideas:
 
