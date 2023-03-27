@@ -67,3 +67,5 @@ Any other SAT formula that is not in 3-SAT will be transformed to a 3-SAT first.
 6. GitHub Repo of my solver: https://example.github./blablabla (do not click, its just an example)
 
 ## Meta-Solver Strategies
+
+There is no template for submitting anything regarding meta-solver strategies. You provide us a nice overview of the information that you want to contribute. Preferably, you also include sources for your knowledge. 
