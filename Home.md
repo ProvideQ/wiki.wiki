@@ -51,8 +51,8 @@ Provide use cases, are interested in using Website/API for research and commerci
 - **Hybrid Algorithm Developer:** 
 [LUH,](https://www.itp.uni-hannover.de/de/ag/osborne) 
 [TUBS-ALG,](https://www.ibr.cs.tu-bs.de/users/fekete/)
-TUBS-IAA, 
-TUBS-IMO <br>
+[TUBS-IAA](http://www.iaa.tu-bs.de/timodewolff/), 
+[TUBS-IMO](https://www.tu-braunschweig.de/mo/team/stiller) <br>
 Develop the hybrid quantum algorithms that are deployed in our tool. 
 - **Meta-Solver Strategy Developers:** 
 [GAMS,](https://www.gams.com/)
@@ -60,3 +60,6 @@ Develop the hybrid quantum algorithms that are deployed in our tool.
 [TUBS-ALG,](https://www.ibr.cs.tu-bs.de/users/fekete/)
 [UzK](https://qi.uni-koeln.de/) <br>
 Develop the meta-solver strategies that are implemented in our tool.
+
+
+
