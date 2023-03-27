@@ -6,7 +6,8 @@ You can contribute the following things:
 - **Solver:** implementations, pointers, or ideas to classical or quantum solvers for a specific problem. 
 - **Meta-Solver Strategies:** knowledge, facts, or ideas that can be used in a meta-solver strategy.
 
-You can contribute your ideas by (preferably) creating an issue with the "idea" tag in this wiki repo or by writing an e-mail to provideq@lists.kit.edu. <br>
+You can contribute your ideas by (preferably) creating an issue with the "idea" tag in this wiki repo. <br>
+Otherwise, you can write an e-mail to provideq@lists.kit.edu. <br>
 We are happy about every contribution and appreciate your support! :)
 
 ## General Ideas:
