@@ -23,15 +23,15 @@ If you want to request the addition of a problem mask, please provide the follow
 4. **Output Format (Optional):**
 5. **Additional Information (e.g. possible Solver):**
 
-Points 1-4 will influence the visualization in the frontend and API. 
+Points 1-4 will influence the visualization in the frontend and API. <br>
 Submitting suggestions for input and output formats helps us to include your request in the frontend and API. <br>
-In some cases, our toolbox might already support an input format for your problem type. 
-For instance, we support GML for Graphs, Dimacs for boolean formulas, and extended UVL for feature models. 
+In some cases, our toolbox might already support an input format for your problem type. <br>
+For instance, we support GML for Graphs, Dimacs for boolean formulas, and extended UVL for feature models. <br>
 You could check this beforehand.
 
 When you request the addition of a problem mask, please consider also proposing at least one solver (classical or quantum) for this problem. 
 
-Example: 
+**Example:**
 1. **Problem Name:** SAT
 2. **Problem Description:** For a given Boolean formula, this algorithm checks if an interpretation satisfies it.
 3. **Input Format (Optional):** Dimacs Standard
@@ -45,21 +45,25 @@ This python solver is super cool: https://pysathq.github.io/
 If you want to contribute a solver, please provide the following information:
 
 1. **Solves Problem:**
-2. **Input Format:**
-3. **Output Format:**
-4. **Additional Information:**
-5. ... code of the solver ...
+2. **Programming Language & Requirements:** 
+3. **Input Format:**
+4. **Output Format:**
+5. **Additional Information:**
+6. ... code of the solver ...
 
-Please make sure that the solved problem is already included in the toolbox. You can check our website (https://provideq.kit.edu) to see which problems are currently supported. <br>
-In points 2 and 3, please describe (in detail) the input and output formats your solver uses; and how the solver can be used programmatically (e.g. python library, console call with parameters, ...). <br>
+Please make sure that the solved problem is already included in the toolbox. <br>
+You can check our website (https://provideq.kit.edu) to see which problems are currently supported. <br>
+In points 2 and 3, please describe (in detail) the input and output formats your solver uses; and how the solver can be used programmatically (e.g. python library, terminal call with parameters, ...). <br>
 In point 4, you can include information about the performance of the solver that is relevant to meta-solver strategies. For instance, your solver is fast when specific characteristics of an input are given.
 
-Example:
+**Example:**
 1. **Solves Problem:** SAT
-2. **Input Format:** Uses the Dimacs Standard. You can call it 
-3. **Output Format:** Given the Dimacs Standard as a String
-4. **Additional Information:** My solver uses the Schöning Algorithm to solve the formula. For 3-SAT formulas, it has the runtime ....
+2. **Programming Language & Requirements:** Implemented in Python 3, requires the *pysat* library.
+3. **Input Format:** Uses the Dimacs Standard. The solver can be called via the terminal. 
+Call the main and pass the absolute path to a dimacs file as an argument. 
+4. **Output Format:** Given the Dimacs Standard as a String
+5. **Additional Information:** My solver uses the Schöning Algorithm to solve the formula. For 3-SAT formulas, it has the runtime ....
 Any other SAT formula that is not in 3-SAT will be transformed to a 3-SAT first. In this case, our algorithm is very slow and should not be used. 
-5. GitHub Repo of my solver: https://example.github./blablabla (its just an example)
+6. GitHub Repo of my solver: https://example.github./blablabla (do not click, its just an example)
 
 ## Meta-Solver Strategies
