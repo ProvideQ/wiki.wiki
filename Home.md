@@ -7,7 +7,7 @@ PS: You can find our tool here --> https://provideq.kit.edu
 **See more:** <br>
 [**Overview (Poster)**](https://github.com/ProvideQ/wiki/blob/main/wiki-resources/poster/ProvideQ%20Poster.svg): Poster giving a short overview of the project <br>
 [**Contribution Guide**](https://github.com/ProvideQ/wiki/wiki/Contribution-Guide): How to contribute to ProvideQ <br>
-**Todo:** How to use the Frontend (planned for April 2023) <br>
+**[User Guide (WIP)](https://github.com/ProvideQ/wiki/wiki/User-Guide)** How to use the Frontend (planned for April 2023) <br>
 **Todo:** How to use the API (planned for April 2023) <br>
 **Todo:** Frontend Documentation (planned for Q2 / 2023) <br>
 **Todo:** Backend Documentation (planned for Q3 / 2023) <be>
