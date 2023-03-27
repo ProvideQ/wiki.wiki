@@ -2,7 +2,7 @@
 
 Hey, if you are searching for ProvideQ documentation, you are at the right spot! <br>
 This wiki contains user guides and (in the future) documentation about the ProvideQ API, Frontend, and Backend. <br>
-PS: You can find our tool here -> https://provideq.kit.edu
+PS: You can find our tool here --> https://provideq.kit.edu
 
 **See more:** <br>
 [**Contribution Guide**](https://github.com/ProvideQ/wiki/wiki/Contribution-Guide): How to contribute to ProvideQ <br>
