@@ -5,6 +5,7 @@ This wiki contains user guides and (in the future) documentation about the Provi
 PS: You can find our tool here --> https://provideq.kit.edu
 
 **See more:** <br>
+[**Overview (Poster)**](https://github.com/ProvideQ/wiki/blob/main/wiki-resources/poster/ProvideQ%20Poster.svg): Poster giving a short overview of the project <br>
 [**Contribution Guide**](https://github.com/ProvideQ/wiki/wiki/Contribution-Guide): How to contribute to ProvideQ <br>
 **Todo:** How to use the Frontend (planned for April 2023) <br>
 **Todo:** How to use the API (planned for April 2023) <br>
