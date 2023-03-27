@@ -39,11 +39,11 @@ Beta versions of ProvideQ are available via:
 - beta.provideq.kit.edu (Web)
 - betaapi.provideq.kit.edu (API)
 
-Our project goal is ambitious, so different stakeholders contribute to different parts of our tool. 
+Our project goal is ambitious, so different stakeholders contribute to different parts of our tool. <br>
 Following is a list of all ProvideQ partners and their roles:
 
 - **Toolbox Developer:** 
-[KIT-TVA](https://tva.kastel.kit.edu/forschung_177.php) <br>
+[KIT-TVA](https://tva.kastel.kit.edu/english/research_177.php) <br>
 Develop the toolbox (Frontend, Backend, API). Host the website. 
 - **Toolbox User:** 
 [4flow,](https://www.4flow.de/index.html)
@@ -57,7 +57,7 @@ Provide use cases, are interested in using Website/API for research and commerci
 Develop the hybrid quantum algorithms that are deployed in our tool. 
 - **Meta-Solver Strategy Developers:** 
 [GAMS,](https://www.gams.com/)
-[KIT-TVA,](https://tva.kastel.kit.edu/forschung_177.php)
+[KIT-TVA,](https://tva.kastel.kit.edu/english/research_177.php)
 [TUBS-ALG,](https://www.ibr.cs.tu-bs.de/users/fekete/)
 [UzK](https://qi.uni-koeln.de/) <br>
 Develop the meta-solver strategies that are implemented in our tool.
