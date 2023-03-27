@@ -12,11 +12,11 @@ We are happy about every contribution and appreciate your support! :)
 
 More details on how to contribute to the previously listed aspects are listed below:
 
-## General Ideas:
+## General Ideas
 
 There is no template for committing general ideas. Just contact us.
 
-## Problem Masks:
+## Problem Masks
 
 If you want to request the addition of a problem mask, please provide the following information:
 
@@ -43,7 +43,7 @@ When you request the addition of a problem mask, please consider also proposing 
 This solver is slow but easy to use: https://www.sat4j.org/ <br>
 This python solver is super cool: https://pysathq.github.io/
 
-## Solver:
+## Solver
 
 If you want to contribute a solver, please provide the following information:
 
