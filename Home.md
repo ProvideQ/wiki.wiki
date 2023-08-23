@@ -62,4 +62,4 @@ Develop the hybrid quantum algorithms that are deployed in our tool.
 [UzK](https://qi.uni-koeln.de/) <br>
 Develop the meta-solver strategies that are implemented in our tool.
 
-<img src="https://github.com/ProvideQ/wiki/blob/main/wiki-resources/home/ProvideQ%20Stakeholder.png"  width="70%" height="70%">
+<img src="https://github.com/ProvideQ/wiki/blob/main/wiki-resources/home/ProvideQ%20Stakeholder.svg"  width="70%" height="70%">
